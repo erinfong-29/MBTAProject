@@ -1,3 +1,11 @@
+%{
+Elasticity.m
+Author: Erin Fong
+Date: 2/6/2026
+Decription: Graphs revenue increase, ridership change, and additional
+income of public transportation given elasticity and new fares.
+%}
+
 bus_I = [];
 bus_fare = [];
 bus_change = [];

@@ -1,3 +1,11 @@
+%{
+TimeVariability.m
+Author: Erin Fong
+Date: 2/5/2026
+Decription: Simulates the time variability when taking the bus, car, or
+train
+%}
+
 bus_wait = randi(5,[1000,1]); %wait up to 5 minutes
 bus96 = 13 + randi(10,[1000,1]); %bus ride takes 14-23 minutes
 bus_transfer = 6 + randi(6,[1000,1]); %transfer takes 7-12 minutes

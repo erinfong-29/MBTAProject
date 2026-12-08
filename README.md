@@ -1,2 +1,2 @@
 # MBTAProject
-Examines equity in the MBTA system
+Examines equity in the MBTA system using MATLAB

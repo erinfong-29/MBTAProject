@@ -3,7 +3,7 @@ TimeVariability.m
 Author: Erin Fong
 Date: 2/5/2026
 Decription: Simulates the time variability when taking the bus, car, or
-train
+train and calculates the average trip time for each.
 %}
 
 bus_wait = randi(5,[1000,1]); %wait up to 5 minutes
